@@ -4,6 +4,6 @@
 
 ## Index of contents
 
-* Installing Arampi-Tools
-* Using Arampi-Tools
-* Current Version
+* Installing Arampi-Tools [soon]
+* Using Arampi-Tools [soon]
+* Current Version [soon]
