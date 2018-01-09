@@ -4,6 +4,13 @@
 
 ## Index of contents
 
-* Installing Arampi-Tools [soon]
+* Installing Arampi-Tools
+⋅⋅* Open Blender
+⋅⋅* Go to File > User Preferences (win Ctrl+Alt+U) (Mac Ctrl+Opt+U)
+⋅⋅* Go to Addons
+⋅⋅* Press "Install Addon from File"
+⋅⋅* Search Arampy-Tools.py
+⋅⋅* Press "Install Addon from File"
+
 * Using Arampi-Tools [soon]
 * Current Version [soon]
