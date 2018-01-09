@@ -13,7 +13,7 @@
   * Press "Install Addon from File"
 
 * Using Arampi-Tools [soon]
-* Current Version [soon]
+* Current Version [0.1]
 
 Arampi Tools v.0.1 - Addon for 3d reconstruction from background images
 
